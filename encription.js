@@ -18,6 +18,7 @@ function generateKey(str, key) {
 }
 
 function cipherText(str, key) {
+    str= str.toUpperCase();
     let result = "";
     for (let i = 0; i < str.length; i++) {
         if (/[A-Z]/.test(str[i])) {
@@ -31,6 +32,7 @@ function cipherText(str, key) {
 }
 
 function decriptText(str, key) {
+    str= str.toUpperCase();
     let result = "";
     for (let i = 0; i < str.length; i++) {
         if (/[A-Z]/.test(str[i])) {
