@@ -1,11 +1,8 @@
-// let string1=new MyString("Zoho Schools Schools Zoho")
-// console.log(string1.mySearch("Schools"))
 
-const text = "GEEKS FOR GEEKS";
-const keyword = "AYUSH";
+
 const alphapets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
-let mukesh = "edwfer";
+
 
 
 
@@ -50,15 +47,3 @@ function decriptText(str, key) {
     }
     return result;
 }
-
-
-
-const upperText = text.toUpperCase();
-const upperKeyword = keyword.toUpperCase();
-const key = generateKey(upperText, upperKeyword);
-const cipher = cipherText(upperText, key);
-const dText = decriptText(cipher, key);
-
-console.log("Key : " + key);
-console.log("Ciphertext : " + cipher);
-console.log("decriptText : " + dText);
