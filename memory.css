@@ -1,0 +1,181 @@
+*{
+    margin: 0%;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    width: 100vw;
+    
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+img{
+    cursor: pointer;
+}
+.playBoard{
+    height: 100%;
+    width: 100%;
+    padding: 50px 95px;
+    
+}
+.button{
+    padding: 10px 43px;
+    border-radius: 30px;
+    border: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.Restart{
+    background-color: #ffa700;
+    color: white;
+}
+.boardBox{
+    display: grid;
+}
+.newgame{
+    background-color: aliceblue;
+    padding: 10px 30px;
+}
+.imgsize{
+       height: 80px;
+    width: 80px;
+    border: 1px solid;
+    border-radius: 100%;
+    padding: 16px;
+    
+}
+.playerlist{
+    display: flex;
+        justify-content: center;
+    gap: 18px;
+
+}
+.player{
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: aqua;
+    display: flex;
+        justify-content: space-around;
+    width: 180px;
+}
+.board{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+       margin-top:40px;
+}
+.black{
+    background-color: black ;
+}
+.disable{
+    pointer-events: none;
+    opacity: 0.6;
+    animation: turn  0.5s linear 1;
+}
+.box{
+    transform: rotateY(180deg);
+    margin-right: 19px;
+    position: absolute;
+}
+.rotate{
+    transform: rotateY(360deg);
+}
+@keyframes turn{
+    from{
+        transform:rotateY(180deg);
+    }
+    to{
+        transform: rotateY(360deg);
+    }
+}
+.open{
+    height: 100%;
+    width: 100%;
+    background-color: #152a38;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.selecttheam{
+    padding: 10px 15px;
+    width: 150px;
+    color: white;
+    background-color:  #bcced9;
+    border-radius: 30px;
+}
+.display{
+    display: none;
+}
+.satartArea{
+    background-color: white;
+    padding: 20px;
+        border-radius: 25px;
+}
+.active1{
+    background-color: #304859 !important;
+     color: white;
+}
+.count{
+     padding: 5px 31px;
+    border-radius: 30px;
+}
+.activeCount{
+     background-color: #304859 !important;
+      color: white;
+}
+.Theam,.playercount,.rowhead{
+    color:#678699;
+        margin-bottom: 10px;
+}
+.row{
+    padding: 5px 30px;
+    border-radius: 30px;
+}
+.activeRow{
+    background-color:  #304859 !important;
+    color: white;
+}
+.startgame{
+       width: 303px;
+    border-radius: 30px;
+    height: 44px;
+    margin-top: 28px;
+    background-color: #fda215;
+    color: white;
+}
+
+.temebuttons ,.NumberOfPlayer{
+    margin-bottom: 10px;
+}
+.gameName{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.row{
+    background-color:  #bcced9;
+    width: 150px;
+}
+.count{
+    background-color:  #bcced9;
+}
+.result{
+    text-align: center;
+    margin-top: 100px;
+}
+.current{
+    background-color: #fda215;
+}
+/* .cover{
+    background-color: #304859;
+    height: 95px;
+    width: 100px;
+    position: relative;
+    border-radius: 100%;
+        top: -6px;
+    left: -10px;
+} */

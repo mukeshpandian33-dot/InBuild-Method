@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Memory Game</title>
+        <link rel="stylesheet" href="memory.css">
+    </head>
+    <body>
+        <div class="main">
+            <div class="open">
+                <div class="openContainer">
+                    <h2 class="gameName">Memory</h2>
+                    <div class="satartArea">
+                        <p class="Theam">Select Theme</p>
+                        <div class="temebuttons "> 
+                            <button class="Number selecttheam">Number</button>
+                            <button class="Icons selecttheam active1">Icons</button>
+                        </div>
+                        <p class="playercount">Select Number of player</p>
+                        <div class="NumberOfPlayer">
+                            <button class="playercount1 count">1</button>
+                            <button class="playercount2 count activeCount">2</button>
+                            <button class="playercount3 count">3</button>
+                            <button class="playercount4 count">4</button>
+                        </div>
+                        <p class="rowhead">Select the row</p>
+                        <div class="rowlist">
+                            <button class="row4 row activeRow">4x4</button>
+                            <button class="row6 row">6x6</button>
+                            <!-- <button class="row8 row">8</button>
+                            <button class="row10 row">10</button> -->
+                        </div>
+                        <button class="startgame">Start game</button>
+                    </div>
+                </div>
+            </div>
+            <div class="playBoard display">
+                <div class="header">
+                    <img class="memory" src="./image/logo.svg">
+                    <!-- <img class="memory" src="/Users/mukesh-zstth018/Documents/game/MemoryGame/image/logo.svg"> -->
+                    <div class="mainbuttons">
+                        <button class="Restart button">Restart</button>
+                        <button class="newgame button">New game</button>
+                    </div>
+                </div>
+                <p class="result"></p>
+                <div class="board">
+                        <div class="boardBox">
+                        </div>
+                </div>
+                <div class="playerlist">
+                            <div class="player1 player">Player1 <p class="player1Score">0</p></div>
+                             <div class="player2 player">Player2 <p class="player2Score">0</p></div>
+                             <div class="player3 player">Player3 <p class="player3Score">0</p></div>
+                             <div class="player4 player">Player4 <p class="player4Score">0</p></div>
+                        </div>
+            </div>
+        </div>
+        <script src="memory.js"></script>
+    </body>
+</html>
