@@ -1,0 +1,8 @@
+ID,Name,Email,password,mobail number,Address,role
+1,Mukesh,mukesh2009@gmail.com,mukesh@2009,7708518511,"107,middle street",seller
+2,naveen,naveen2009@gmail.com,naveen@2009,9889993546,"165,south street",buyer
+3,chella,chelladurai2009@gmail.com,chella@2009,8767798435,"109,north street",seller
+4,Mira,mira@gmail.com,mira@1990,9875643289,"103,south street",buyer
+5,Arun,arun@gmail.com,1234,8765432190,address,seller
+6,Arun,arun@gmail1.com,12345,9876543210,address,buyer
+7,ibrahim,ibu,1234567890,1234567890,aadi street,seller
